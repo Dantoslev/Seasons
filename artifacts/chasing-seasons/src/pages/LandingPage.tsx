@@ -76,7 +76,9 @@ export default function LandingPage() {
           {/* Links Section */}
           <motion.div variants={itemVariants} className="w-full max-w-md flex flex-col gap-4 mt-8">
             <a 
-              href="#" 
+              href="https://open.spotify.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-between w-full p-4 rounded-xl bg-card border border-white/10 hover:border-primary/50 hover:bg-white/5 transition-all duration-300"
               data-testid="link-spotify"
             >
@@ -87,7 +89,9 @@ export default function LandingPage() {
             </a>
             
             <a 
-              href="#" 
+              href="https://www.instagram.com/urid4n/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-between w-full p-4 rounded-xl bg-card border border-white/10 hover:border-pink-500/50 hover:bg-white/5 transition-all duration-300"
               data-testid="link-instagram"
             >
@@ -98,7 +102,9 @@ export default function LandingPage() {
             </a>
 
             <a 
-              href="#" 
+              href="https://soundcloud.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-between w-full p-4 rounded-xl bg-card border border-white/10 hover:border-[#ff5500]/50 hover:bg-white/5 transition-all duration-300"
               data-testid="link-soundcloud"
             >
@@ -109,7 +115,9 @@ export default function LandingPage() {
             </a>
 
             <a 
-              href="#" 
+              href="https://music.apple.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-between w-full p-4 rounded-xl bg-card border border-white/10 hover:border-white/30 hover:bg-white/5 transition-all duration-300"
               data-testid="link-applemusic"
             >
