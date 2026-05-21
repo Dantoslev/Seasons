@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Chasing Seasons"
+version = "1.0.0"
+id = "artifacts/chasing-seasons"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26036
+
+[services.development]
+run = "pnpm --filter @workspace/chasing-seasons run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/chasing-seasons", "run", "build" ]
+publicDir = "artifacts/chasing-seasons/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26036"
+BASE_PATH = "/"
